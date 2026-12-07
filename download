@@ -1,0 +1,14 @@
+# Virtual environments and Python caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw/processed datasets and teaching docs (never upload to GitHub)
+data/
+docs/
+reports/test_predictions.csv
+
+# OS and notebook artefacts
+.DS_Store
+.ipynb_checkpoints/
